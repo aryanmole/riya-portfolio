@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riya Mole · Data Analyst</title>
+<meta name="description" content="Riya Mole is a Data Analyst turning raw data into insights, decisions and measurable impact.">
+<meta property="og:title" content="Riya Mole · Data Analyst"><meta property="og:description" content="Analytics, BI, ML and AI, with a playground to try.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FCF9F2;--ink:#25233A;--mut:#54526b;--acc:#4A5BE0;--lav:#DCD6FF;--card:#FFFEFA;--line:#E9DFCA;--mint:#CDEFE0;--peach:#FFD9C9;--sky:#CFE6FF;--lemon:#FFF1B8;--pink:#FFD6E8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:70px;height:100%}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Instrument Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque','Arial Narrow',sans-serif;line-height:1;margin:0;letter-spacing:-.02em}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}
+section{padding:96px 0}
+h2{font-size:clamp(34px,6vw,64px);font-weight:800;margin-bottom:28px;max-width:16ch}
+.sub{color:var(--mut);max-width:60ch}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;overflow-x:auto;white-space:nowrap;height:56px}
+nav b{font-family:'Bricolage Grotesque',sans-serif;margin-right:auto;font-size:20px}
+nav a{text-decoration:none;font-size:15px;color:var(--mut);padding:4px 0;border-bottom:2px solid transparent}
+nav a.on{color:var(--ink);border-color:var(--acc)}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--acc);width:0;z-index:30}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;padding:40px 0}
+#bg{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(54px,12vw,168px);font-weight:800;letter-spacing:-.04em}
+.hero h1 span{display:inline-block;transition:transform .3s}
+.hero h1 span:hover{transform:translateY(-8px) rotate(-3deg);color:var(--acc)}
+.tag{font-size:clamp(20px,3vw,30px);max-width:24ch;margin:22px 0 10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;border:2px solid var(--ink);text-decoration:none;font-weight:600;background:transparent;transition:transform .15s}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{transform:translate(var(--mx,0),var(--my,0))}
+.status{display:inline-flex;gap:8px;align-items:center;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:5px 14px;background:var(--card)}
+.status i{width:9px;height:9px;border-radius:50%;background:#2fb344;display:inline-block}
+.about{display:grid;grid-template-columns:1fr 1.5fr;gap:44px}
+.photo {
+    aspect-ratio: 4 / 5;
+    width: 100%;
+    max-width: 320px;
+    background: repeating-linear-gradient(
+        45deg,
+        var(--lav),
+        var(--lav) 12px,
+        var(--bg) 12px,
+        var(--bg) 24px
+    );
+    border-radius: 6px 90px 6px 6px;
+    overflow: hidden;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+.big{font-size:clamp(22px,3vw,32px);font-family:'Bricolage Grotesque',sans-serif;font-weight:700;line-height:1.2;margin:0 0 18px}
+.tl{border-left:2px solid var(--ink);margin:30px 0 0 6px;padding-left:20px}
+.tl p{margin:0 0 12px;position:relative}.tl p::before{content:"";position:absolute;left:-27px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--acc)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+.num{padding:22px 16px 22px 0;border-bottom:1px solid var(--line);position:relative;min-height:190px;cursor:default}
+.num .n{font:800 clamp(46px,6vw,78px)/1 'Bricolage Grotesque',sans-serif;color:var(--acc)}
+.num .l{font-weight:600;margin-top:6px}
+.num .d{font-size:14px;color:var(--ink);margin-top:8px;max-height:0;opacity:0;overflow:hidden;transition:max-height .35s,opacity .35s}.num::after{content:"Hover or tap to see the story";font-size:12px;color:var(--mut);display:block;margin-top:10px}.num:hover .d,.num:focus .d,.num.open .d{max-height:160px;opacity:1}.num:hover::after,.num:focus::after,.num.open::after{display:none}.num{cursor:pointer;transition:transform .2s,box-shadow .2s}.num:hover,.num.open{transform:translateY(-4px);box-shadow:0 8px 18px #25233A22}
+
+.job{border-top:2px solid var(--ink)}.job:last-child{border-bottom:2px solid var(--ink)}
+.job summary{list-style:none;display:flex;gap:16px;justify-content:space-between;align-items:baseline;padding:20px 0;cursor:pointer;flex-wrap:wrap}
+.job summary::-webkit-details-marker{display:none}
+.job h3{font-size:clamp(22px,3vw,34px)}.job small{color:var(--mut);font-size:15px}
+.job ul{margin:0 0 22px;padding-left:20px;max-width:78ch}.job li{margin-bottom:6px}
+.job[open] summary h3{color:var(--acc)}
+.proj{display:grid;grid-template-columns:1fr 1.15fr;gap:34px;padding:38px 0;border-top:2px solid var(--ink)}
+.proj h3{font-size:clamp(28px,4vw,46px);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.chips span{background:var(--lav);padding:3px 11px;border-radius:99px;font-size:13px;font-weight:500}
+.proj dl{margin:0}.proj dt{font-weight:600;margin-top:12px}.proj dd{margin:0;color:var(--mut)}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;align-self:start}
+.demo .note{font-size:12px;color:var(--mut);margin-bottom:8px}
+.demo button.s{border:1px solid var(--ink);background:transparent;border-radius:6px;padding:6px 12px;margin:3px 3px 3px 0;font-size:14px}
+.demo button.s.on,.demo button.s:hover{background:var(--ink);color:var(--bg)}
+.kpis{display:flex;gap:10px;margin:10px 0}.kpis div{flex:1;border:1px solid var(--line);padding:8px;border-radius:6px;font-size:13px}.kpis b{display:block;font:700 22px 'Bricolage Grotesque',sans-serif}
+#log{font:12px/1.5 ui-monospace,monospace;height:84px;overflow:hidden;color:var(--mut)}
+.chunk{border:1px solid var(--line);padding:8px 10px;margin:6px 0;border-radius:6px;font-size:14px;transition:.3s;opacity:.5}
+.chunk.hit{opacity:1;border-color:var(--acc);background:var(--lav)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.flow button{border:1.5px solid var(--ink);background:transparent;border-radius:8px;padding:8px 12px;font-weight:600}
+.flow button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.flow i{color:var(--mut);font-style:normal}
+.play{background:var(--mint);color:var(--ink);border-radius:10px;padding:clamp(18px,4vw,40px)}
+.play h3{font-size:clamp(24px,4vw,40px);margin-bottom:8px}.play .sub{color:inherit;opacity:.75}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}td,th{border-bottom:1px solid #25233A22;padding:5px 8px;text-align:left}
+.bar{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:14px}.bar i{display:block;height:16px;background:var(--acc);border-radius:3px;transition:width .5s}.bar span{min-width:92px}
+.play .btn{border-color:var(--ink);color:var(--ink);padding:8px 16px}.play .btn.p{color:#fff}
+.skills{display:grid;grid-template-columns:1fr 1.3fr;gap:30px}
+.sk{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.sk h3{font-size:19px;width:100%;margin-top:4px}
+.sk button{border:1.5px solid var(--ink);background:transparent;border-radius:99px;padding:5px 13px;font-size:14px}
+.sk button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#skout{position:sticky;top:80px;border-left:4px solid var(--acc);padding:6px 0 6px 18px;align-self:start}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:2px solid var(--ink)}.edu div{padding:22px 20px 22px 0}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.ph div{aspect-ratio:1;border:2px dashed var(--line);border-radius:6px;display:grid;place-items:center;color:var(--mut);font-size:13px;text-align:center;padding:8px}
+.contact{background:var(--acc);color:#fff;border-radius:10px;padding:clamp(24px,5vw,60px)}
+.contact h2{max-width:14ch;margin-bottom:18px}.contact a{color:#fff}
+form{display:grid;gap:10px;max-width:520px;margin-top:22px}
+input,textarea{font:inherit;padding:11px;border-radius:6px;border:0;background:#fff;color:#1B1B25;width:100%}
+.hero{background:var(--sky)}.num{padding-left:16px;border-radius:6px}.num:nth-child(5n+1){background:var(--peach)}.num:nth-child(5n+2){background:var(--lemon)}.num:nth-child(5n+3){background:var(--pink)}.num:nth-child(5n+4){background:var(--lav)}.num:nth-child(5n){background:var(--mint)}.chips span:nth-child(3n+2){background:var(--mint)}.chips span:nth-child(3n){background:var(--peach)}.demo{background:var(--card)}.sk button:hover{background:var(--lemon)}.photo{border-radius:6px 90px 6px 6px}
+.gantt{margin-top:22px;position:relative}.row{position:relative;height:50px;border-bottom:1px dashed var(--line)}.rl{font-size:13px;color:var(--mut);margin:12px 0 2px}.bk{position:absolute;top:7px;height:36px;border:2px solid var(--ink);border-radius:99px;font-size:12px;font-weight:600;padding:0 8px;overflow:hidden;white-space:nowrap;color:var(--ink);cursor:pointer}.bk.on{background:var(--acc)!important;color:#fff;border-color:var(--acc)}.yrs{position:relative;height:22px;font-size:12px;color:var(--mut)}.yrs span{position:absolute;transform:translateX(-50%)}#sto{margin-top:20px;border-left:4px solid var(--acc);padding:4px 0 4px 18px;min-height:130px}#sto h3{font-size:28px;margin-bottom:8px}
+section:nth-of-type(2){background:#FFEFB8}section:nth-of-type(4){background:#D6F0E2}section:nth-of-type(7){background:#D5E7FA}section:nth-of-type(8){background:#FAD8E8}section:nth-of-type(9){background:#FFDCCB}h2::after{content:"";display:block;width:72px;height:8px;border-radius:4px;background:var(--acc);margin-top:14px}section:nth-of-type(2) h2::after{background:#E8A200}section:nth-of-type(4) h2::after{background:#1E9E6A}section:nth-of-type(7) h2::after{background:#2A7FD4}section:nth-of-type(8) h2::after{background:#D6458A}section:nth-of-type(9) h2::after{background:#E8683A}.contact h2::after{background:#fff}.job[open]{background:#FFFCF580}.job:hover summary h3{color:var(--acc)}
+footer{padding:34px 0 80px;color:var(--mut);font-size:14px}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:var(--bg);opacity:0;pointer-events:none;transition:.2s}
+#top.show{opacity:1;pointer-events:auto}
+@media(max-width:820px){.about,.proj,.skills,.edu{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr}section{padding:64px 0}#skout{position:static}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div id="bar"></div>
+<nav aria-label="Main"><div class="wrap"><b>Riya Mole</b>
+<a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#playground">Playground</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero" id="home"><canvas id="bg" aria-hidden="true"></canvas><div class="wrap">
+<span class="status"><i></i><span id="status"></span></span>
+<h1 aria-label="Riya Mole" id="name"></h1>
+<p class="tag">Making data make sense: raw data into insights, insights into decisions.</p>
+<p class="sub">Data Analyst with an M.S. in Data Science. I work across BI, manufacturing analytics, predictive modeling, automation and AI.</p>
+<div class="btns"><a class="btn p mag" href="#projects">Explore my work</a><a class="btn mag" id="resume" href="resume.pdf" target="_blank" rel="noopener">Download resume</a><a class="btn mag" href="#contact">Let’s connect</a></div>
+</div></header>
+
+<section id="about"><div class="wrap"><h2>A little about me</h2>
+<div class="about"><div class="photo" id="photo"><img src="photo.jpg" alt="Your Photo" /></div>
+<div><p class="big">I like the moment a messy dataset starts to explain itself.</p>
+<p>My path started in computer science, then an M.S. in Data Science at Michigan Tech. Along the way I’ve worked on factory floors and in research labs: pricing models for walnut shelling, scrap and downtime analysis for plastics, forecasting models, and an LLM chatbot built alongside psychiatrists and psychologists.</p>
+<p>I enjoy both sides of data: the technical build, and the business conversation that decides what to do with it.</p>
+<p><a href="#story">Follow my career as a data story ↓</a></p>
+<p class="sub">Powered by curiosity and an unreasonable number of browser tabs.</p></div></div></div></section>
+
+<section id="story"><div class="wrap"><h2>My career as a data story</h2><p class="sub">Read it left to right, from Computer Science to Data Science to business analytics and AI. Each bar is a chapter: tap one to read it.</p><div class="gantt" id="gantt"></div><div id="sto" aria-live="polite"></div></div></section>
+<section><div class="wrap"><h2>The numbers behind my work</h2><p class="sub">Hover or tap a figure to see what was done. All from my resume.</p><br>
+<div class="nums" id="nums"></div></div></section>
+
+<section id="experience"><div class="wrap"><h2>Experience</h2>
+<details class="job" open><summary><h3>Data Analyst, Crain Walnut Shelling</h3><small>Mar 2026 – Oct 2026</small></summary><ul>
+<li>Analyzed 10 years of sales history and live market conditions to build a dynamic Excel pricing model.</li><li>Standardized pricing across walnut varieties, resulting in a 10% revenue increase.</li><li>Investigated cracker-head production data to find what drives halves-yield loss.</li><li>Built a Power Apps and Power Automate application showing live yield percentages per machine, supporting a 25% yield improvement.</li><li>Built 8–9 dashboards covering shipping, labor wages, sales history, shelling and packing.</li><li>Developed a packing scheduler to replace manual scheduling.</li></ul></details>
+<details class="job"><summary><h3>Graduate Research Assistant, Michigan Technological University</h3><small>May 2024 – Feb 2026</small></summary><ul>
+<li>Designed and deployed an LLM-powered mental health chatbot with sentiment-aware responses, raising engagement by 30%.</li><li>Applied RLHF, improving response quality by 23%.</li><li>Developed supervised classifiers to identify trauma-response patterns in conversations.</li><li>Worked with psychiatrists and psychologists to validate model outputs.</li><li>Integrated LLM generation, sentiment analysis and classification into one end-to-end system.</li></ul></details>
+<details class="job"><summary><h3>Data Analyst, Kamala Plastic</h3><small>Apr 2022 – May 2023</small></summary><ul>
+<li>Reduced scrap rates by 22% through root-cause analysis.</li><li>Improved operational efficiency by 17% with Python and SQL pipelines.</li><li>Built Tableau dashboards for OEE, cycle time, defect rates and throughput.</li></ul></details>
+<details class="job"><summary><h3>Data Analyst, Atharva Solutions</h3><small>Feb 2020 – Feb 2021</small></summary><ul>
+<li>Improved demand-planning accuracy by 15% using Random Forest and SVM models.</li><li>Cut reporting turnaround by 40%.</li><li>Built ETL pipelines across SQL, APIs and flat files.</li></ul></details>
+</div></section>
+
+<section id="projects"><div class="wrap"><h2>Projects as case studies</h2>
+<article class="proj"><div><h3>Streaming sensor data pipeline</h3><p class="sub">50,000+ live telemetry events through Kafka and Spark Structured Streaming into PostgreSQL, with a Power BI dashboard refreshing every 2–5 seconds.</p>
+<div class="chips"><span>Apache Kafka</span><span>Spark Structured Streaming</span><span>PostgreSQL</span><span>Power BI</span></div>
+<dl><dt>Problem</dt><dd>Operators needed to spot trends and outliers as they happened, not in next day’s report.</dd><dt>Approach</dt><dd>Kafka ingests events, Spark processes them, PostgreSQL stores them, Power BI displays them.</dd><dt>Implementation</dt><dd>Defined KPIs and alert thresholds for near real-time monitoring.</dd><dt>Outcome</dt><dd>50,000+ events processed end to end.</dd></dl></div>
+<div class="demo"><div class="note">Simulated demo with random numbers. Not connected to any real system.</div>
+<svg id="line" viewBox="0 0 400 130" width="100%" role="img" aria-label="Simulated live temperature chart"></svg>
+<div class="kpis"><div><b id="k1">–</b>latest °C</div><div><b id="k2">0</b>events</div><div><b id="k3">0</b>alerts</div></div>
+<label style="font-size:14px">Alert threshold: <b id="thv">75</b>°C <input type="range" id="th" min="65" max="90" value="75" style="padding:0"></label>
+<div id="log" aria-hidden="true"></div></div></article>
+<article class="proj"><div><h3>RAG-based data Q&amp;A tool</h3><p class="sub">Natural-language Q&amp;A over a 2,700+ document knowledge base, with source-cited answers instead of manual report searching.</p>
+<div class="chips"><span>Python</span><span>LangChain</span><span>FAISS</span><span>OpenAI GPT-4o</span><span>FastAPI</span></div>
+<dl><dt>Problem</dt><dd>Finding answers meant searching through reports by hand.</dd><dt>Approach</dt><dd>Retrieve the most relevant chunks, then generate an answer grounded in them.</dd><dt>Outcome</dt><dd>1–3 second response latency, served through FastAPI.</dd></dl></div>
+<div class="demo"><div class="note">Simulated demo with 4 sample chunks and canned answers. No backend or API is connected.</div><div id="rq"></div><div id="rc"></div><p id="ra" style="font-size:15px;min-height:60px"></p></div></article>
+<article class="proj"><div><h3>LLM-powered mental health chatbot</h3><p class="sub">A sentiment-aware conversational system that adapts responses to a user’s emotional tone. A research project, not a diagnostic tool or a substitute for professional care.</p>
+<div class="chips"><span>LLMs</span><span>Sentiment analysis</span><span>Supervised classification</span><span>RLHF</span></div>
+<dl><dt>Outcome</dt><dd>30% higher engagement and 23% better response quality; outputs validated with psychiatrists and psychologists.</dd></dl></div>
+<div class="demo"><div class="note">Architecture overview. Click a stage.</div><div class="flow" id="flow"></div><p id="fd" style="min-height:70px;font-size:15px"></p></div></article>
+<p class="sub">More case studies will be added here.</p></div></section>
+
+<section id="playground"><div class="wrap"><div class="play"><h3>Playground: the data detective</h3>
+<p class="sub">Case file: the plant manager says scrap climbed this month and wants to know why before Friday’s review. The made-up data covers 4 machines, 2 shifts and 2 materials. Inspect all three views, then name the cause. Fewer wrong guesses means a higher score.</p>
+<div id="g"></div></div></div></section>
+
+<section id="skills"><div class="wrap"><h2>Skills, and where I used them</h2><p class="sub">Pick a skill to see the work behind it.</p><br>
+<div class="skills"><div id="sklist"></div><div id="skout" aria-live="polite">Select a skill.</div></div></div></section>
+
+<section><div class="wrap"><h2>Education</h2><div class="edu"><div><h3>M.S. Data Science</h3>Michigan Technological University<br><small>Aug 2023 – May 2025</small></div><div><h3>B.Tech Computer Science</h3>Dr. D. Y. Patil College of Engineering and Technology<br><small>Aug 2019 – May 2023</small></div></div></div></section>
+
+<section><div class="wrap"><h2>Beyond the datasets</h2><p class="sub">Interests, books and music to be added. My toxic trait: asking one more question about the data.</p>
+<div class="ph"><div>Photo 1</div><div>Photo 2</div><div>Photo 3</div></div></div></section>
+
+<section id="contact"><div class="wrap"><div class="contact"><h2>Have a problem worth solving? Let’s talk.</h2>
+<p><a id="mail" href="#"></a> · <a href="https://linkedin.com/in/riyamole" target="_blank" rel="noopener">LinkedIn</a></p>
+<form id="cf"><input id="cn" placeholder="Your name" required aria-label="Your name"><input id="ce" type="email" placeholder="Your email" required aria-label="Your email"><textarea id="cm" rows="4" placeholder="Message" required aria-label="Message"></textarea><button class="btn" style="background:#fff;color:#2B3BE8;border-color:#fff">Send via Gmail</button><small>This opens Gmail with the message filled in. Nothing is sent from this page.</small></form></div></div></section>
+<footer><div class="wrap">© <span id="yr"></span> Riya Mole. Built with curiosity and a lot of coffee-fueled queries.</div></footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+// ===== CONFIG: edit your details here =====
+const CONFIG={email:"moleriya13@gmail.com",status:"Open to Data Analyst roles",resumeUrl:"resume.pdf",photoUrl:""};
+// resumeUrl: link to your resume PDF. photoUrl: link to your photo.
+const $=s=>document.querySelector(s),el=(t,h,c)=>{const e=document.createElement(t);if(h!=null)e.innerHTML=h;if(c)e.className=c;return e};
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+try{
+$('#status').textContent=CONFIG.status;$('#yr').textContent=new Date().getFullYear();
+$('#mail').href='mailto:'+CONFIG.email;$('#mail').textContent=CONFIG.email;
+if(CONFIG.resumeUrl){const r=$('#resume');r.href=CONFIG.resumeUrl;r.target='_blank';r.rel='noopener'}else $('#resume').addEventListener('click',()=>alert('Add your resume link in CONFIG.resumeUrl.'));
+if(CONFIG.photoUrl)$('#photo').innerHTML='<img alt="Riya Mole" src="'+CONFIG.photoUrl+'">';
+}catch(e){}
+$('#name').innerHTML='Riya Mole'.split('').map(c=>c==' '?' ':'<span aria-hidden="true">'+c+'</span>').join('');
+// hero background: drifting numbers
+(()=>{const c=$('#bg'),x=c.getContext('2d');let w,h,p=[];const col=()=>getComputedStyle(document.documentElement).getPropertyValue('--mut');
+const rs=()=>{w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;p=Array.from({length:w<600?18:38},()=>({x:Math.random()*w,y:Math.random()*h,v:.15+Math.random()*.4,t:(Math.random()*100|0)+(Math.random()<.4?'%':''),s:12+Math.random()*16}))};
+rs();addEventListener('resize',rs);
+const d=()=>{x.clearRect(0,0,w,h);x.fillStyle=col();p.forEach(o=>{x.font=o.s+'px Bricolage Grotesque, sans-serif';x.fillText(o.t,o.x,o.y);if(!RM){o.y-=o.v;if(o.y<-20){o.y=h+20;o.x=Math.random()*w}}});if(!RM)requestAnimationFrame(d)};d()})();
+// metrics
+const M=[[10,'%','Revenue increase','Dynamic pricing model built on 10 years of sales history and live market conditions.'],[25,'%','Production yield improvement','Live yield-monitoring app helped leadership make machine and liner-change decisions.'],[22,'%','Scrap reduction','Root-cause analysis of scrap and downtime issues.'],[17,'%','Operational efficiency','Python and SQL pipelines to process production data.'],[30,'%','User engagement','LLM mental health chatbot with sentiment-aware responses.'],[23,'%','Response quality','RLHF applied to improve chatbot responses.'],[15,'%','Demand-planning accuracy','Random Forest and SVM predictive models.'],[40,'%','Faster reporting','Standardized data models and ETL pipelines automated reporting.']];
+M.forEach(m=>{const d=el('div','<div class="n" data-t="'+m[0]+'">0'+m[1]+'</div><div class="l">'+m[2]+'</div><div class="d">'+m[3]+'</div>','num');d.tabIndex=0;d.setAttribute('role','button');d.onclick=()=>d.classList.toggle('open');d.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();d.classList.toggle('open')}};$('#nums').append(d)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const t=+e.target.dataset.t;if(RM){e.target.textContent=t+'%';return}let s=null;const f=ts=>{s=s||ts;const k=Math.min((ts-s)/1100,1);e.target.textContent=Math.round(t*k)+'%';if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}));
+document.querySelectorAll('.n').forEach(n=>io.observe(n));
+// streaming sim
+(()=>{let v=[],ev=0,al=0,t=68;const th=$('#th');th.oninput=()=>$('#thv').textContent=th.value;
+const tick=()=>{t+=(Math.random()-.47)*4;t=Math.max(60,Math.min(92,t));v.push(t);if(v.length>40)v.shift();ev+=Math.floor(8+Math.random()*10);
+const hot=t>+th.value;if(hot)al++;
+const pts=v.map((y,i)=>(i*10)+','+(125-(y-55)*3)).join(' '),ty=125-(+th.value-55)*3;
+$('#line').innerHTML='<line x1="0" x2="400" y1="'+ty+'" y2="'+ty+'" stroke="#d33" stroke-dasharray="4"/><polyline fill="none" stroke="#2B3BE8" stroke-width="2.5" points="'+pts+'"/>';
+$('#k1').textContent=t.toFixed(1);$('#k2').textContent=ev;$('#k3').textContent=al;
+const l=$('#log');l.insertAdjacentHTML('afterbegin','sensor-'+(1+Math.random()*4|0)+' '+t.toFixed(1)+'°C '+(hot?'ALERT':'ok')+'<br>');while(l.children.length>6)l.lastChild.remove()};
+tick();setInterval(()=>{if(!document.hidden&&!RM)tick()},900)})();
+// RAG sim
+(()=>{const C=['Q3 scrap report: scrap rose after a resin supplier change.','Maintenance log: Machine 3 cooling fault in week 2.','Pricing memo: walnut varieties standardized in March.','Shipping summary: on-time rate held steady.'];
+const Q=[['Why did scrap rise?',[0,1],'Scrap rose after a resin supplier change, and Machine 3 had a cooling fault in week 2. [Q3 scrap report] [Maintenance log]'],['How was pricing handled?',[2],'Prices were standardized across walnut varieties in March. [Pricing memo]'],['Is shipping on time?',[3],'The on-time rate held steady. [Shipping summary]']];
+Q.forEach((q,i)=>{const b=el('button',q[0],'s');b.onclick=()=>{document.querySelectorAll('#rq .s').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#ra').textContent='Retrieving…';[...$('#rc').children].forEach((c,j)=>c.classList.remove('hit'));setTimeout(()=>{q[1].forEach(j=>$('#rc').children[j].classList.add('hit'));$('#ra').textContent='Answering…'},RM?0:700);setTimeout(()=>$('#ra').textContent=q[2],RM?0:1500)};$('#rq').append(b)});
+C.forEach(c=>$('#rc').append(el('div',c,'chunk')))})();
+// chatbot flow
+(()=>{const S=[['User input','A person sends a message (sample, fictional text only).'],['Sentiment analysis','Estimates the emotional tone of the message.'],['Classification','Supervised classifiers flag trauma-response patterns, validated with clinicians.'],['LLM response','The LLM writes a reply adapted to the tone and context.'],['Feedback loop','RLHF uses human feedback to improve response quality.']];
+S.forEach((s,i)=>{const b=el('button',s[0]);b.onclick=()=>{document.querySelectorAll('#flow button').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#fd').textContent=s[1]};$('#flow').append(b);if(i<4)$('#flow').append(el('i','→'))});$('#flow button').click()})();
+// detective game
+(()=>{const mats=['A','B'],rows=[];['M1','M2','M3','M4'].forEach(m=>['Day','Night'].forEach(s=>mats.forEach(t=>{const vol=400+((m.charCodeAt(1)*7+(s=='Night'?3:0)+(t=='B'?5:0))%5)*40;const rate=(m=='M3'&&t=='B')?.09:.02+(s=='Night'?.004:0);rows.push({m,s,t,vol,def:Math.round(vol*rate),dt:Math.round(10+(m=='M3'?15:5))})})));
+const g=$('#g');let seen={},tries=0,done=false;
+const agg=k=>{const o={};rows.forEach(r=>{o[r[k]]=o[r[k]]||[0,0];o[r[k]][0]+=r.def;o[r[k]][1]+=r.vol});return o};
+const dims={m:'Machine',s:'Shift',t:'Material'};
+function draw(view){seen[view]=1;const a=agg(view),mx=Math.max(...Object.values(a).map(v=>v[0]/v[1]));
+g.innerHTML='<p><b>Progress:</b> '+Object.keys(seen).length+' of 3 views inspected · Tries: '+tries+'</p><div>'+Object.keys(dims).map(k=>'<button class="btn '+(k==view?'p':'')+'" data-v="'+k+'">By '+dims[k].toLowerCase()+'</button>').join(' ')+'</div><div style="margin:14px 0">'+Object.entries(a).map(([k,v])=>'<div class="bar"><span>'+dims[view]+' '+k+'</span><i style="width:'+(v[0]/v[1]/mx*55)+'%"></i>'+(v[0]/v[1]*100).toFixed(1)+'% defects</div>').join('')+'</div><details><summary>Raw data ('+rows.length+' rows)</summary><table><tr><th>Machine</th><th>Shift</th><th>Material</th><th>Volume</th><th>Defects</th></tr>'+rows.map(r=>'<tr><td>'+r.m+'</td><td>'+r.s+'</td><td>'+r.t+'</td><td>'+r.vol+'</td><td>'+r.def+'</td></tr>').join('')+'</table></details><p><b>What’s causing the scrap?</b></p><div id="ans"></div><p id="fb"></p>';
+g.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>draw(b.dataset.v));
+[['Night shift',0],['Machine M3',0],['Material B',0],['M3 running Material B',1]].forEach(o=>{const b=el('button',o[0],'btn');b.onclick=()=>{tries++;if(o[1]){done=true;const sc=Math.max(1,3-(tries-1))*(Object.keys(seen).length>=3?33:25);g.innerHTML='<h3>Case closed. Score: '+Math.min(100,sc+1)+'/100</h3><p>Each single view looked suspicious, but only the combination of Machine M3 and Material B has a 9% defect rate. Everything else sits near 2%. Slicing by one field at a time can blame the wrong thing, so always cross two dimensions before you recommend a fix. At Crain Walnut Shelling I used the same approach on cracker-head production data to find what drives halves-yield loss.</p><button class="btn p" id="rs">Play again</button>';$('#rs').onclick=()=>{seen={};tries=0;draw('m')}}else{$('#fb').textContent=o[0]+' is part of the story, but does it explain all the scrap? Check how the dimensions interact.'}};$('#ans').append(b)})}
+draw('m')})();
+// skills
+(()=>{const P={C:'Crain Walnut Shelling',G:'Michigan Tech research (chatbot)',K:'Kamala Plastic',A:'Atharva Solutions',S:'Streaming pipeline project',R:'RAG Q&A project'};
+const G={'Programming and analysis':{Python:'KGSR',SQL:'KA',PostgreSQL:'S','SQL Server':'','Pandas':'','NumPy':'','Scikit-learn':'A',Statsmodels:''},'BI and visualization':{'Power BI':'S',Tableau:'K','Advanced Excel':'C','Pivot Tables':'','VBA':'','Dashboard design':'CK','KPI development':'KS'},'Statistical and predictive analytics':{Regression:'','Classification':'G','Clustering':'','Time-series forecasting':'',ARIMA:'',Prophet:'','Random Forest':'A',SVM:'A','Hypothesis testing':'','Root-cause analysis':'KC'},'Data engineering and automation':{'ETL pipelines':'KA','Apache Kafka':'S','Spark Structured Streaming':'S',APIs:'A','Data validation':'','Power Apps':'C','Power Automate':'C'},'AI and machine learning':{LLMs:'GR','Retrieval-augmented generation':'R',LangChain:'R',FAISS:'R',RLHF:'G','Sentiment analysis':'G',FastAPI:'R'}};
+Object.entries(G).forEach(([cat,sk])=>{const d=el('div','<h3>'+cat+'</h3>','sk');Object.entries(sk).forEach(([n,r])=>{const b=el('button',n);b.onclick=()=>{document.querySelectorAll('.sk button').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#skout').innerHTML='<h3>'+n+'</h3><p>'+(r?'Used in: '+[...r].map(c=>P[c]).join('; ')+'.':'Part of my toolkit. A specific project example will be added.')+'</p>'};d.append(b)});$('#sklist').append(d)})})();
+// career story
+(()=>{const T0=2019.5,SP=7.4,pc=v=>((v-T0)/SP*100)+'%';
+const R=[['Learning',[['B.Tech CS',2019.6,2023.4,'var(--lav)','From Computer Science','I started with the fundamentals at Dr. D. Y. Patil College of Engineering and Technology (Aug 2019 – May 2023).'],['M.S. Data Science',2023.6,2025.4,'var(--sky)','To Data Science','At Michigan Technological University (Aug 2023 – May 2025) I moved from building software to turning data into decisions.']]],
+['Business analytics',[['Atharva',2020.1,2021.1,'var(--mint)','First analytics role','At Atharva Solutions I improved demand-planning accuracy by 15% with Random Forest and SVM models, cut reporting turnaround by 40%, and built ETL pipelines across SQL, APIs and flat files.'],['Kamala',2022.3,2023.4,'var(--peach)','Manufacturing analytics','At Kamala Plastic, root-cause analysis cut scrap by 22%, Python and SQL pipelines improved efficiency by 17%, and Tableau dashboards tracked OEE, cycle time, defect rates and throughput.'],['Crain',2026.2,2026.8,'var(--lemon)','Business analytics at scale','At Crain Walnut Shelling I built a pricing model (10% revenue increase), a live yield app that supported a 25% yield improvement, 8–9 dashboards, and a packing scheduler.']]],
+['AI and ML',[['Chatbot research',2024.4,2026.1,'var(--pink)','AI and machine learning','As a graduate research assistant I built an LLM mental health chatbot: 30% higher engagement, 23% better response quality with RLHF, validated with psychiatrists and psychologists.']]]];
+const g=$('#gantt');let all=[];
+R.forEach(([n,bs])=>{g.append(el('div',n,'rl'));const r=el('div',null,'row');bs.forEach(b=>{const k=el('button',b[0],'bk');k.style.left=pc(b[1]);k.style.width=pc(b[2]+T0).replace(/.*/,((b[2]-b[1])/SP*100)+'%');k.style.background=b[3];k.title=b[4];k.onclick=()=>{all.forEach(x=>x.classList.remove('on'));k.classList.add('on');$('#sto').innerHTML='<h3>'+b[4]+'</h3><p>'+b[5]+'</p>'};all.push(k);r.append(k)});g.append(r)});
+const y=el('div',null,'yrs');for(let i=2020;i<=2026;i++){const s=el('span',i);s.style.left=pc(i);y.append(s)}g.append(y);all[0].click()})();
+// nav, progress, top, magnets, contact
+const secs=[...document.querySelectorAll('header[id],section[id]')],links=[...document.querySelectorAll('nav a')];
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;$('#bar').style.width=(y/h*100)+'%';$('#top').classList.toggle('show',y>600);let cur=secs[0].id;secs.forEach(s=>{if(s.offsetTop-120<=y)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+cur))},{passive:true});
+$('#top').onclick=()=>scrollTo({top:0});
+if(!RM)document.querySelectorAll('.mag').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-r.left-r.width/2)/6+'px');b.style.setProperty('--my',(e.clientY-r.top-r.height/2)/6+'px')});b.addEventListener('mouseleave',()=>{b.style.setProperty('--mx','0px');b.style.setProperty('--my','0px')})});
+$('#cf').onsubmit=e=>{e.preventDefault();const n=$('#cn').value.trim(),em=$('#ce').value.trim(),m=$('#cm').value.trim();const u='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(CONFIG.email)+'&su='+encodeURIComponent('Hello from '+n)+'&body='+encodeURIComponent(m+'\n\nFrom: '+n+' ('+em+')');const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.click()};
+</script></body></html>
